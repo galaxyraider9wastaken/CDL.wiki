@@ -1,4 +1,6 @@
 # Vector Library
-The Vector Library is used for the different vector datatypes that CDL uses, sadly adding and vector equations are not added yet but the Classes are. The vector library has 3 Classes and no functions.
+The Vector Library is used for the different vector classes that CDL uses. The vector library has 4 Classes and 5.
 # Classes
-The first data type is called Vector2 And has two arguments X and Y, the next data type is called Vector3 And has three arguments X, Y and Z, The last data type is called Vector4 and it has 4 arguments X, Y, Z, W. Note: All the arguments are floats.
+The first class is called Vector2 And has two arguments X and Y, the next data type is called Vector3 And has three arguments X, Y and Z, The last data type is called Vector4 and it has 4 arguments X, Y, Z, W the fourth one is just called vector but there is no constructor. Note: All the previous arguments are floats.
+# Functions 
+All the functions are in the vector class, the first function is a Vector 4 and called add the first argument has an int thats named VType it can be 4 things if its 2 it will add Vector2s if its 3 it will add Vector3s and if its 4 it will add vector4s, then the next 4 argumets are floats put the number of the corresponding vector you want to add if the vector is smaller then 4 just put 0 then do the same thing with the next 4 but its the second vector you want to add, the statement will return a vector4 but if your vector is smaller then that just set some parts of that vector to yours for example `vec2.X = vec4.X; vec2.Y = vec4.Y;`. its the same thing with the next three function except they just subtract, multiple and divide. The last function has the same input and output it just normalizes the vector.
