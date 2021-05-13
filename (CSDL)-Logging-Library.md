@@ -1,6 +1,0 @@
-# Logging library 
-The logging library is used for logging and can be helpful in many debugging situations. The Logging Library has 1 Class And 1 function.
-# Classes
-There is one Class and its called Log the their is a constructor with 2 arguments the first one is called is an int called logState, it can be two things if logState is one then it will write the log to a file and if log state is 2 then it will write the log to the console. The second argument is the file path its optional so you only need to fill it out if logState is 1.
-# Functions
-The only function is LogMsg the first argument is the message you want it to log the second is the line whatever the message saying is from, you can just set it to zero if your logging a message and not a piece of code executing same with the next argument FileName its just the file the logged code its from. The last argument is MessageStatus if you set it to nothing it will be zero but you can also set it to one and two if its set to 0 the log message status will be nothing if you set it to one the status will be warning and if you set it to three the status will be error. 
