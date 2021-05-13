@@ -21,4 +21,4 @@ Divides two Vectors and returns a Vector4, Vtype is length of Vector you want to
 
 NORMALIZE:
 `public Vector4 Normalize(int VType, float X1, float Y1, float Z1 = 0, float W1 = 0, float X2, float Y2, float Z2 = 0, float W2 = 0)`
-Normalizes a vector and returns a vector 4, Vtype is length of Vector you want to normalize and floats that have one at the end are for the first vector and the ones that have a two at the end are for the second vector.
+Normalizes a vector and returns a vector4 that points from the first vector to the second vector, Vtype is length of Vector you want to normalize and floats that have one at the end are for the first vector and the ones that have a two at the end are for the second vector.
