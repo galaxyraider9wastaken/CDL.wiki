@@ -50,3 +50,15 @@ Divides 2 Vector3s, Returns the Divided Vector3s.
 DivideVec4:
 `Vector4 Vector:: DivideVec4(Vector4 V1, Vector4 V2)`
 Divides 2 Vector4s, Returns the Divided Vector4s.
+
+NormalizeVec2:
+`NormalizeVec2(Vector2 V1, Vector2 V2)`
+Takes two Vectors and returns a vector pointing from V1 To V2.
+
+NormalizeVec3:
+`NormalizeVec3(Vector3 V1, Vector3 V2)`
+Takes two Vectors and returns a vector pointing from V1 To V2.
+
+NormalizeVec4:
+`NormalizeVec4(Vector4 V1, Vector2 V4)`
+Takes two Vectors and returns a vector pointing from V1 To V2.
