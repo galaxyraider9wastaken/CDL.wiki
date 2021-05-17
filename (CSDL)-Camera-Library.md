@@ -1,8 +1,8 @@
 ### Description
 The CSDL Camera Library is used for following objects and make custom viewports.
 ### Creating A Camera
-You create a camera with `public Camera(Vector2 viewPort)`
-The ViewPort is how wide the view of the camera is (by pixels), do not make it bigger then the window or there will be an error.
+You create a camera with `public Camera(Vector2 viewPort, Window window)`
+The ViewPort is how wide the view of the camera is (by pixels), do not make it bigger then the window or there will be an error, and window is the window you want to use that view port in.
 ### Functions 
 FOLLOW POSITION:
 `public void FollowPosition(Vector3 Position, int WinWidth, int WinHeight)`
