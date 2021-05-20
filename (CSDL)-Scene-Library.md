@@ -1,7 +1,7 @@
 # Description
 
 # Creating A Scene
-
+Note: You create a scene at the start of the code and you can change some things later but you need to declare it at the start and not declare any other scenes.
 # Functions
 
 ## ShaderFunctions
