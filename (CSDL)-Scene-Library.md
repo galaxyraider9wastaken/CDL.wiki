@@ -6,7 +6,7 @@ Note: You create a scene at the start of the code and you can change some things
 
 ## ShaderFunctions
 
-Note: if you dont enter the shader it will be set to default.
+Note: if you dont enter the shader it will be set to default, also these functions work in both scene classes 2d and 3d.
 
 SET VERTEX SHADER:
 `public static void SetVertexShader(Shader Shader)`
